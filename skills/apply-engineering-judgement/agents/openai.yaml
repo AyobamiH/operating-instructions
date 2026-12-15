@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apply Engineering Judgement"
+  short_description: "Trace causes, fix the right layer, verify outcomes"
+  default_prompt: "Use $apply-engineering-judgement to diagnose this problem, preserve completed work and deliver a correction with evidence of the intended outcome."

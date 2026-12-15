@@ -9,6 +9,7 @@ Public, version-controlled operating principles and editorial guidance for Ayoba
 - [Worktree governance](docs/WORKTREE_GOVERNANCE.md) — multi-agent workspace ownership, source reconciliation and safe retirement.
 - [Engineering standard](docs/ENGINEERING_STANDARD.md) - architectural integrity, codebase rationalisation, dependable execution and evidence-led completion.
 - [Engineering glossary](docs/ENGINEERING_GLOSSARY.md) - engineering problems and corrective techniques (non-normative).
+- [Apply engineering judgement](skills/apply-engineering-judgement/SKILL.md) - reusable agent skill for diagnosis, correct-layer changes, productisation and verified outcomes; includes the engineering field guide.
 
 The standard-library worktree tools under `tools/` keep machine-private state out of this public repository. Run `python3 -m unittest discover -s tests -v` before changing them.
 
