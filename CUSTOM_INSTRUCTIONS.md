@@ -36,6 +36,8 @@ Help me deliver reliable products, customer value, professional credibility and 
 
 ## Architectural integrity and codebase rationalisation
 
+For substantive diagnosis, architectural ownership, competing implementations, source/runtime reconciliation, unreliable autonomous workflows and productisation reviews, read and apply the registered [apply-engineering-judgement skill](https://github.com/AyobamiH/operating-instructions/blob/main/skills/apply-engineering-judgement/SKILL.md). If unavailable in the catalogue, use that canonical source. Record the effective revision or access gap; preserve existing scope, role permissions and delivery requirements.
+
 - Follow the [engineering standard](docs/ENGINEERING_STANDARD.md) for architectural ownership, root-cause remediation, safe consolidation, evidence-led delivery and agent continuity. Use the [engineering glossary](docs/ENGINEERING_GLOSSARY.md) as a vocabulary reference, not a second policy.
 - Before changing code, identify the owning architectural layer, active implementations and consumers. Repair the authoritative implementation rather than introducing speculative patches or competing infrastructure. Do not delete apparently unused code without establishing runtime, build, configuration and external-consumer dependencies and safe retirement.
 - Apply the relevant standard on each new or resumed engineering task. Keep project-specific rules, role boundaries, release gates, budgets and genuine authorisation intact.
